@@ -391,31 +391,6 @@ Potential enhancements include:
 
 ```md
 ![Data Model](data_model.png)
-```
-
-## Flights Table
-
-```md
-![Flights Table](flights_table.png)
-```
-
-## Airlines Table
-
-```md
-![Airlines Table](airlines_table.png)
-```
-
-## Airports Table
-
-```md
-![Airports Table](airports_table.png)
-```
-
-## Cancellation Codes Table
-
-```md
-![Cancellation Codes](cancellation_codes_table.png)
-```
 
 ---
 
