@@ -65,6 +65,10 @@ US-Flight-Performance-Dashboard/
 │   ├── cancellation_codes.csv
 │   └── flights.csv
 │
+├── 📄 dashboard.png
+│
+├── 📄 data_model.png
+│
 ├── 📄 flight-status-dashboard.pbix
 │
 ├── 📄 README.md
@@ -379,27 +383,26 @@ Potential enhancements include:
 
 ---
 
-# 📸 Project Screenshots
+---
+
+# 📷 Project Screenshots
 
 ## Dashboard
 
-```md
 ![Dashboard](dashboard.png)
-```
 
 ## Data Model
 
-```md
 ![Data Model](data_model.png)
 
 ---
 
-# 📬 Contact
+# 📫 Contact
 
-If you have any questions, suggestions, or feedback regarding this project, feel free to open an issue or connect with me on GitHub.
+If you have any questions, suggestions, or feedback regarding this project, feel free to open an issue or connect with me on LinkedIn.
 
 ---
 
 # ⭐ Support
 
-If you found this project helpful or interesting, consider giving the repository a **⭐ Star**. It helps others discover the project and supports my portfolio.
+If you found this project helpful or interesting, consider giving the repository a **⭐ Star**.
