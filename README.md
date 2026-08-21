@@ -35,7 +35,7 @@ The dashboard enables users to analyze:
 > Replace the image below with a screenshot of your dashboard after uploading it to the repository.
 
 ```md
-![Dashboard](dashboard.png)
+![Dashboard](./dashboard.png)
 ```
 
 ---
